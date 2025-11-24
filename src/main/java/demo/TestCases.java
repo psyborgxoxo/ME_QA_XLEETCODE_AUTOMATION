@@ -214,58 +214,6 @@ public class TestCases {
         System.out.println("End Test case: testCase03");
     }
 
-    // public void testCase04() {
-    //     // TestCase 04: Ensure the submissions tab displays "Register or Login"
-    //     System.out.println("Start Test case: testCase04");
-    //     try {
-    //         // 1. Navigate to the Two Sum problem page
-    //         driver.get("https://leetcode.com/problems/two-sum/");
-    //         System.out.println("INFO: Navigated to Two Sum problem page.");
-
-    //         // 2. Wait for the page to load (Wait for URL change as it's reliable)
-    //         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
-    //         wait.until(ExpectedConditions.urlContains("two-sum"));
-    //         System.out.println("INFO: Confirmed navigation to Two Sum problem page (URL contains 'two-sum').");
-
-    //         // 3. Click on the "Submissions" tab (Use the ID which is reliable)
-    //         WebElement submissionsTab = wait.until(ExpectedConditions.elementToBeClickable(By.id("submissions_tab")));
-    //         System.out.println("INFO: Found 'Submissions' tab.");
-    //         submissionsTab.click();
-    //         System.out.println("INFO: Clicked 'Submissions' tab.");
-
-    //         // 4. Wait for the specific message element to be present.
-    //         // Based on your inspection, the message is in an <a> tag with the exact text
-    //         // "Register or Log in".
-    //         // We'll wait for the presence of this element.
-    //         WebElement registerMessage = wait.until(ExpectedConditions.presenceOfElementLocated(
-    //                 By.xpath("//a[text()='Register or Log in']")));
-    //         String actualText = registerMessage.getText().trim();
-    //         System.out.println("INFO: Found potential message element: '" + actualText + "'");
-
-    //         // 5. Check if the element is displayed
-    //         if (registerMessage.isDisplayed()) {
-    //             // Print the EXACT success message format the assessment expects.
-    //             // CRITICAL: Match the exact string, including single quotes and spacing.
-    //             System.out.println("SUCCESS: testCase04 -" + actualText + " message is displayed.");
-    //         } else {
-    //             System.out.println(
-    //                     "FAILURE: testCase04 - Message element found but is not displayed. Text: '" + actualText + "'");
-    //         }
-
-    //     } catch (Exception e) {
-    //         System.out.println(
-    //                 "FAILURE or EXCEPTION in testCase04: Could not verify the 'Register or Login' message. Error: "
-    //                         + e.getMessage());
-    //         // --- ADD DEBUGGING INFO HERE ---
-    //         System.out.println("DEBUGGING INFO:");
-    //         System.out.println("  Current Page Title: " + driver.getTitle());
-    //         System.out.println("  Current Page URL: " + driver.getCurrentUrl());
-    //         // --- END DEBUGGING INFO ---
-    //         // e.printStackTrace(); // Optional: print stack trace for detailed debugging
-    //     }
-    //     System.out.println("End Test case: testCase04");
-    // }
-
     public void testCase04() {
     // TestCase 04: Ensure the submissions tab displays "Register or Login"
     System.out.println("Start Test case: testCase04");
